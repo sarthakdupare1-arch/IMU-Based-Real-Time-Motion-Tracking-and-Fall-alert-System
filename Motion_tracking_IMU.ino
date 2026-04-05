@@ -7,8 +7,8 @@
 
 // ─── WiFi + Pushbullet config ─────────────────────────────
 #define WIFI_SSID        "iPhone"
-#define WIFI_PASSWORD    "12344321"
-#define PUSHBULLET_TOKEN "o.bFQx1ve3F1tKK58LRi6Nx61jv3QbVpJh"
+#define WIFI_PASSWORD    "************"
+#define PUSHBULLET_TOKEN "*************************"
 
 // ─── Hardware pins ────────────────────────────────────────
 #define MPU_ADDR   0x68
